@@ -2,6 +2,26 @@
 
 Testa is a project and requirements management application with a Spring Boot API, a React frontend, and PostgreSQL storage. This guide is for developers who need to run the current application locally.
 
+## About this repository
+
+This is my fork of [beryll0/Testa](https://github.com/beryll0/Testa), a team project. The full commit history is kept, so each person's work stays credited to them.
+
+**Tech stack:** Java 21, Spring Boot, PostgreSQL, React, TypeScript, Vite, Tailwind CSS, Docker
+
+### My contributions (Rana Karaca)
+
+I worked mainly on the React frontend:
+
+- **Login page:** replaced the demo entry screen with a regular login flow, using mock accounts at that stage ([f360f15](https://github.com/ranakaraca/Testa/commit/f360f15))
+- **Projects:** added project creation and deletion ([ff82716](https://github.com/ranakaraca/Testa/commit/ff82716))
+- **Project members:** added adding and removing members on projects the user owns ([006d16a](https://github.com/ranakaraca/Testa/commit/006d16a))
+- **Test cases:** restored test case execution ([b50adad](https://github.com/ranakaraca/Testa/commit/b50adad)) and made delete labels consistent ([df100ba](https://github.com/ranakaraca/Testa/commit/df100ba))
+- **Docker and Nginx:** updated the frontend container configuration ([caca34c](https://github.com/ranakaraca/Testa/commit/caca34c))
+
+### Team
+
+Emre Şurğun, Beril Akçay, Rana Karaca, Murat Sönmez, Ali Tunahan Başer
+
 ## Requirements
 
 - Git
